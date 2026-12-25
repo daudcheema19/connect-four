@@ -1,0 +1,41 @@
+{
+ "source": "http://blog.gamesolver.org/data/",
+ "sets": {
+  "Test_L3_R1": {
+   "positions": 1000,
+   "correct": 1000,
+   "mean_ms": 0.0411,
+   "mean_nodes": 50
+  },
+  "Test_L2_R1": {
+   "positions": 1000,
+   "correct": 1000,
+   "mean_ms": 0.0408,
+   "mean_nodes": 449
+  },
+  "Test_L2_R2": {
+   "positions": 1000,
+   "correct": 1000,
+   "mean_ms": 3.9641,
+   "mean_nodes": 39739
+  },
+  "Test_L1_R1": {
+   "positions": 1000,
+   "correct": 1000,
+   "mean_ms": 0.2712,
+   "mean_nodes": 3264
+  },
+  "Test_L1_R2": {
+   "positions": 1000,
+   "correct": 1000,
+   "mean_ms": 125.912,
+   "mean_nodes": 1175979
+  },
+  "Test_L1_R3": {
+   "positions": 1000,
+   "correct": 1000,
+   "mean_ms": 7048.9809,
+   "mean_nodes": 55949553
+  }
+ }
+}
