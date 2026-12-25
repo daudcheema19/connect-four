@@ -23,10 +23,10 @@ from .engine import H, W
 from .net import Net, save
 
 DEFAULTS = dict(
-    seed=1, ch=48, blocks=4, workers=6, train_threads=6,
-    generations=100, games=5000, slots=256, sims=200,
+    seed=1, ch=48, blocks=4, workers=6, train_threads=4,
+    generations=80, games=4000, slots=256, sims=200,
     window_min=4, window_max=20,        # generations of data trained on
-    reuse=4.0,                          # average number of times a position is seen
+    reuse=3.0,                          # average number of times a position is seen
     batch=512, lr=2e-3, lr_end=1e-4, weight_decay=1e-4,
     ema=0.999, value_mix=0.5,           # value target = mix * search value + (1 - mix) * result
 )
@@ -61,7 +61,9 @@ def update(net, ema, opt, data, cfg, gen, rng):
         pi, tv = torch.from_numpy(data["pi"][i]), torch.from_numpy(target_v[i])
         flip = torch.from_numpy(rng.random(len(i)) < 0.5)       # mirror half the batch
         x[flip], pi[flip] = x[flip].flip(-1), pi[flip].flip(-1)
-        logits, v = net(x)
+        with torch.autocast("cpu", torch.bfloat16):     # about 1.4x faster here
+            logits, v = net(x.to(memory_format=torch.channels_last))
+        logits, v = logits.float(), v.float()
         lp = -(pi * F.log_softmax(logits, 1)).sum(1).mean()
         lv = F.mse_loss(v, tv)
         opt.zero_grad(set_to_none=True)
@@ -95,6 +97,7 @@ def run(folder, overrides):
     torch.manual_seed(cfg["seed"])
     net, ema = Net(cfg["ch"], cfg["blocks"]), Net(cfg["ch"], cfg["blocks"])
     ema.load_state_dict(net.state_dict())
+    net.to(memory_format=torch.channels_last)
     opt = torch.optim.AdamW(net.parameters(), lr=cfg["lr"], weight_decay=cfg["weight_decay"])
 
     ckpts = sorted(folder.glob("net_*.pt"))
