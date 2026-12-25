@@ -1,5 +1,8 @@
+import ast
 import pathlib
 import random
+import subprocess
+import sys
 
 import pytest
 
@@ -49,8 +52,15 @@ def test_published_sets_if_downloaded(solver):
         assert solver.solve(*e.from_moves([int(c) - 1 for c in seq])) == int(score)
 
 
-def test_training_code_never_uses_the_solver():
-    for name in ("engine", "mcts", "net", "selfplay", "train"):
-        f = pathlib.Path("c4") / f"{name}.py"
-        if f.exists():
-            assert "evaluation" not in f.read_text(), f"{name} refers to evaluation code"
+def test_training_code_never_loads_the_solver():
+    """Import everything training uses, in a fresh interpreter, and look at what got loaded."""
+    code = ("import sys, c4.train, c4.selfplay, c4.mcts, c4.net, c4.engine;"
+            "print([m for m in sys.modules if m.startswith('c4.evaluation')])")
+    out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True)
+    assert out.stdout.strip() == "[]"
+    for f in pathlib.Path("c4").glob("*.py"):       # nor through a late import
+        for node in ast.walk(ast.parse(f.read_text())):
+            names = ([a.name for a in node.names] if isinstance(node, ast.Import)
+                     else [node.module or ""] + [a.name for a in node.names]
+                     if isinstance(node, ast.ImportFrom) else [])
+            assert not any("evaluation" in n or "solver" in n for n in names), f
