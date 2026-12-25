@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 dependencies = ["numpy", "numba", "torch"]
 
 [dependency-groups]
-dev = ["pytest", "playwright", "matplotlib"]
+dev = ["pytest", "playwright==1.64.0", "matplotlib"]
 
 [tool.uv]
 package = false
