@@ -89,7 +89,7 @@ function clearMind() {
   $("#mind-title").textContent = "What it is thinking";
   $("#detail").textContent = "Its numbers appear once it has moved.";
   $("#win").textContent = "–";
-  $("#bars").setAttribute("aria-label", "No search yet");
+  $("#bars").setAttribute("aria-label", "No numbers yet");
 }
 /** r is from the view of the player to move at ply `ply`. */
 function showMind(r, ply, forAgent) {
@@ -101,7 +101,7 @@ function showMind(r, ply, forAgent) {
   });
   $("#bars").setAttribute("aria-label", r.share.map((s, c) => `column ${c + 1} ${pct(s)}`).join(", "));
   $("#mind-title").textContent = forAgent ? `Move ${ply + 1}: what it is thinking` : `Move ${ply + 1}: what it would do in your place`;
-  const looked = r.sims ? `${r.sims} positions searched` : "No search, only the network's first instinct";
+  const looked = r.sims ? `Simulated ${r.sims} possibilities` : "Gut feeling only, nothing simulated";
   $("#detail").textContent = `Favours column ${top + 1}. ${looked}` + (r.done ? `, ${r.ms < 1000 ? Math.round(r.ms) + " ms" : (r.ms / 1000).toFixed(1) + " s"}.` : "…");
   const v = (forAgent ? r.value : -r.value) / 2 + .5;
   $("#win").textContent = pct(Math.min(1, Math.max(0, v)));
