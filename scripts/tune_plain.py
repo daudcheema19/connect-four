@@ -26,7 +26,7 @@ def score(job):
 
 if __name__ == "__main__":
     jobs = [(c, s) for s in (200, 2000, 20000) for c in (0.3, 0.5, 0.7, 1.0, 1.4, 2.0)]
-    with mp.Pool(5) as p:
+    with mp.Pool(2) as p:
         out = p.map(score, jobs, chunksize=1)
     (ROOT / "results" / "plain_tuning.json").write_text(json.dumps(out, indent=1) + "\n")
     for r in out:
