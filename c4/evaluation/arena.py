@@ -15,6 +15,10 @@ class NetPlayer:
         self.search = mcts.Search(self.ev, slots, max(sims, 1))
 
     def scores(self, curs, masks):
+        n = self.search.games
+        if len(curs) > n:
+            return np.concatenate([self.scores(curs[i:i + n], masks[i:i + n])
+                                   for i in range(0, len(curs), n)])
         if self.sims == 0:
             return self.search.run(curs, masks, 1)[2]
         return self.search.run(curs, masks, self.sims)[0]
