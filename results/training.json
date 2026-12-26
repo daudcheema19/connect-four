@@ -1,0 +1,29 @@
+{
+ "config": {
+  "seed": 1,
+  "ch": 48,
+  "blocks": 4,
+  "workers": 6,
+  "train_threads": 4,
+  "generations": 80,
+  "games": 4000,
+  "slots": 256,
+  "sims": 200,
+  "window_min": 4,
+  "window_max": 20,
+  "reuse": 3.0,
+  "batch": 512,
+  "lr": 0.002,
+  "lr_end": 0.0001,
+  "weight_decay": 0.0001,
+  "ema": 0.999,
+  "value_mix": 0.5
+ },
+ "games": 320000,
+ "positions": 9332389,
+ "simulations": 1866477800,
+ "network_evaluations": 543415961,
+ "training_steps": 54680,
+ "hours_self_play": 2.53,
+ "hours_total": 3.22
+}

@@ -1,0 +1,722 @@
+[
+ {
+  "generation": 0,
+  "games": 0,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   0.72,
+   0.6725,
+   0.765
+  ],
+  "wins": 288,
+  "draws": 0,
+  "losses": 112,
+  "moving_first": 0.74,
+  "moving_second": 0.7
+ },
+ {
+  "generation": 1,
+  "games": 4000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   0.645,
+   0.6,
+   0.69
+  ],
+  "wins": 258,
+  "draws": 0,
+  "losses": 142,
+  "moving_first": 0.71,
+  "moving_second": 0.58
+ },
+ {
+  "generation": 2,
+  "games": 8000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   0.765,
+   0.72,
+   0.8076
+  ],
+  "wins": 306,
+  "draws": 0,
+  "losses": 94,
+  "moving_first": 0.815,
+  "moving_second": 0.715
+ },
+ {
+  "generation": 3,
+  "games": 12000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   0.8475,
+   0.8125,
+   0.8825
+  ],
+  "wins": 339,
+  "draws": 0,
+  "losses": 61,
+  "moving_first": 0.89,
+  "moving_second": 0.805
+ },
+ {
+  "generation": 5,
+  "games": 20000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   0.9625,
+   0.9425,
+   0.98
+  ],
+  "wins": 385,
+  "draws": 0,
+  "losses": 15,
+  "moving_first": 0.99,
+  "moving_second": 0.935
+ },
+ {
+  "generation": 8,
+  "games": 32000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 12,
+  "games": 48000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 18,
+  "games": 72000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 25,
+  "games": 100000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 35,
+  "games": 140000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 50,
+  "games": 200000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 70,
+  "games": 280000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 80,
+  "games": 320000,
+  "sims": 0,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 0,
+  "games": 0,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   0.98,
+   0.965,
+   0.9925
+  ],
+  "wins": 392,
+  "draws": 0,
+  "losses": 8,
+  "moving_first": 0.99,
+  "moving_second": 0.97
+ },
+ {
+  "generation": 1,
+  "games": 4000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   0.985,
+   0.9725,
+   0.995
+  ],
+  "wins": 394,
+  "draws": 0,
+  "losses": 6,
+  "moving_first": 0.995,
+  "moving_second": 0.975
+ },
+ {
+  "generation": 2,
+  "games": 8000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   0.9925,
+   0.9825,
+   1.0
+  ],
+  "wins": 397,
+  "draws": 0,
+  "losses": 3,
+  "moving_first": 0.99,
+  "moving_second": 0.995
+ },
+ {
+  "generation": 3,
+  "games": 12000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 5,
+  "games": 20000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 8,
+  "games": 32000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 12,
+  "games": 48000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   0.9975,
+   0.9925,
+   1.0
+  ],
+  "wins": 399,
+  "draws": 0,
+  "losses": 1,
+  "moving_first": 1.0,
+  "moving_second": 0.995
+ },
+ {
+  "generation": 18,
+  "games": 72000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 25,
+  "games": 100000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 35,
+  "games": 140000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 50,
+  "games": 200000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 70,
+  "games": 280000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wins": 400,
+  "draws": 0,
+  "losses": 0,
+  "moving_first": 1.0,
+  "moving_second": 1.0
+ },
+ {
+  "generation": 80,
+  "games": 320000,
+  "sims": 200,
+  "opponent": "random",
+  "score": [
+   0.995,
+   0.9875,
+   1.0
+  ],
+  "wins": 398,
+  "draws": 0,
+  "losses": 2,
+  "moving_first": 1.0,
+  "moving_second": 0.99
+ },
+ {
+  "generation": 0,
+  "games": 0,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.105,
+   0.0762,
+   0.135
+  ],
+  "wins": 40,
+  "draws": 4,
+  "losses": 356,
+  "moving_first": 0.135,
+  "moving_second": 0.075
+ },
+ {
+  "generation": 1,
+  "games": 4000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.0788,
+   0.0537,
+   0.1062
+  ],
+  "wins": 26,
+  "draws": 11,
+  "losses": 363,
+  "moving_first": 0.105,
+  "moving_second": 0.0525
+ },
+ {
+  "generation": 2,
+  "games": 8000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.2325,
+   0.1963,
+   0.2725
+  ],
+  "wins": 86,
+  "draws": 14,
+  "losses": 300,
+  "moving_first": 0.31,
+  "moving_second": 0.155
+ },
+ {
+  "generation": 3,
+  "games": 12000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.4475,
+   0.4025,
+   0.495
+  ],
+  "wins": 164,
+  "draws": 30,
+  "losses": 206,
+  "moving_first": 0.5225,
+  "moving_second": 0.3725
+ },
+ {
+  "generation": 5,
+  "games": 20000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.585,
+   0.5425,
+   0.6275
+  ],
+  "wins": 220,
+  "draws": 28,
+  "losses": 152,
+  "moving_first": 0.6075,
+  "moving_second": 0.5625
+ },
+ {
+  "generation": 8,
+  "games": 32000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.8562,
+   0.8213,
+   0.89
+  ],
+  "wins": 339,
+  "draws": 7,
+  "losses": 54,
+  "moving_first": 0.9175,
+  "moving_second": 0.795
+ },
+ {
+  "generation": 12,
+  "games": 48000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.92,
+   0.8925,
+   0.945
+  ],
+  "wins": 368,
+  "draws": 0,
+  "losses": 32,
+  "moving_first": 0.95,
+  "moving_second": 0.89
+ },
+ {
+  "generation": 18,
+  "games": 72000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.96,
+   0.94,
+   0.9775
+  ],
+  "wins": 383,
+  "draws": 2,
+  "losses": 15,
+  "moving_first": 0.9925,
+  "moving_second": 0.9275
+ },
+ {
+  "generation": 25,
+  "games": 100000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.9513,
+   0.93,
+   0.97
+  ],
+  "wins": 380,
+  "draws": 1,
+  "losses": 19,
+  "moving_first": 0.9875,
+  "moving_second": 0.915
+ },
+ {
+  "generation": 35,
+  "games": 140000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.9513,
+   0.93,
+   0.97
+  ],
+  "wins": 380,
+  "draws": 1,
+  "losses": 19,
+  "moving_first": 0.98,
+  "moving_second": 0.9225
+ },
+ {
+  "generation": 50,
+  "games": 200000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.9537,
+   0.9325,
+   0.9725
+  ],
+  "wins": 381,
+  "draws": 1,
+  "losses": 18,
+  "moving_first": 0.995,
+  "moving_second": 0.9125
+ },
+ {
+  "generation": 70,
+  "games": 280000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.9575,
+   0.9375,
+   0.975
+  ],
+  "wins": 383,
+  "draws": 0,
+  "losses": 17,
+  "moving_first": 1.0,
+  "moving_second": 0.915
+ },
+ {
+  "generation": 80,
+  "games": 320000,
+  "sims": 200,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.9625,
+   0.9425,
+   0.98
+  ],
+  "wins": 385,
+  "draws": 0,
+  "losses": 15,
+  "moving_first": 1.0,
+  "moving_second": 0.925
+ },
+ {
+  "generation": 80,
+  "games": 320000,
+  "sims": 25,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.9875,
+   0.975,
+   0.9975
+  ],
+  "wins": 395,
+  "draws": 0,
+  "losses": 5,
+  "moving_first": 0.995,
+  "moving_second": 0.98
+ },
+ {
+  "generation": 80,
+  "games": 320000,
+  "sims": 50,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.975,
+   0.96,
+   0.9875
+  ],
+  "wins": 390,
+  "draws": 0,
+  "losses": 10,
+  "moving_first": 1.0,
+  "moving_second": 0.95
+ },
+ {
+  "generation": 80,
+  "games": 320000,
+  "sims": 100,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.955,
+   0.9337,
+   0.9738
+  ],
+  "wins": 381,
+  "draws": 2,
+  "losses": 17,
+  "moving_first": 0.99,
+  "moving_second": 0.92
+ },
+ {
+  "generation": 80,
+  "games": 320000,
+  "sims": 400,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.9475,
+   0.925,
+   0.9675
+  ],
+  "wins": 377,
+  "draws": 4,
+  "losses": 19,
+  "moving_first": 1.0,
+  "moving_second": 0.895
+ },
+ {
+  "generation": 80,
+  "games": 320000,
+  "sims": 800,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.9475,
+   0.925,
+   0.9675
+  ],
+  "wins": 378,
+  "draws": 2,
+  "losses": 20,
+  "moving_first": 0.9975,
+  "moving_second": 0.8975
+ },
+ {
+  "generation": 80,
+  "games": 320000,
+  "sims": 1600,
+  "opponent": "plain, equal simulations",
+  "score": [
+   0.9425,
+   0.92,
+   0.9637
+  ],
+  "wins": 375,
+  "draws": 4,
+  "losses": 21,
+  "moving_first": 0.9825,
+  "moving_second": 0.9025
+ }
+]

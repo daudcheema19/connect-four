@@ -1,0 +1,546 @@
+{
+ "openings": {
+  "first_player_wins": 121,
+  "draws": 39,
+  "second_player_wins": 40
+ },
+ "random": {
+  "by_theory": {
+   "theory win": {
+    "games": 161,
+    "wins": 161,
+    "draws": 0,
+    "losses": 0
+   },
+   "theory draw": {
+    "games": 78,
+    "wins": 78,
+    "draws": 0,
+    "losses": 0
+   },
+   "theory loss": {
+    "games": 161,
+    "wins": 161,
+    "draws": 0,
+    "losses": 0
+   }
+  },
+  "lost_games": []
+ },
+ "plain search 200": {
+  "by_theory": {
+   "theory win": {
+    "games": 161,
+    "wins": 161,
+    "draws": 0,
+    "losses": 0
+   },
+   "theory draw": {
+    "games": 78,
+    "wins": 78,
+    "draws": 0,
+    "losses": 0
+   },
+   "theory loss": {
+    "games": 161,
+    "wins": 135,
+    "draws": 3,
+    "losses": 23
+   }
+  },
+  "lost_games": [
+   {
+    "opening": "4146",
+    "agent_first": false,
+    "moves": "414644665546326222554516577777112721133",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "2746",
+    "agent_first": false,
+    "moves": "2746341",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "3744",
+    "agent_first": false,
+    "moves": "3744241",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "3353",
+    "agent_first": false,
+    "moves": "3353462",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "6651",
+    "agent_first": false,
+    "moves": "6651437",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "5111",
+    "agent_first": false,
+    "moves": "5111463233242122311354765565627663544",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "4143",
+    "agent_first": false,
+    "moves": "414344747365775633565576671354161113222",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "5541",
+    "agent_first": false,
+    "moves": "5541643",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "4131",
+    "agent_first": false,
+    "moves": "4131542",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "2633",
+    "agent_first": false,
+    "moves": "2633441",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "4431",
+    "agent_first": false,
+    "moves": "4431542",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "2236",
+    "agent_first": false,
+    "moves": "2236445",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "7364",
+    "agent_first": true,
+    "moves": "73642443323344411232226667676771171155",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "6151",
+    "agent_first": false,
+    "moves": "6151443",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "6251",
+    "agent_first": false,
+    "moves": "6251437",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "5257",
+    "agent_first": false,
+    "moves": "5257454463362",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "3453",
+    "agent_first": true,
+    "moves": "345355344354434111131552127662277777666622",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "3643",
+    "agent_first": false,
+    "moves": "3643241",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "5745",
+    "agent_first": false,
+    "moves": "5745326",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "3235",
+    "agent_first": false,
+    "moves": "323533255252265564737664446",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "4342",
+    "agent_first": false,
+    "moves": "434244145551671577517722252466726661133",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "3147",
+    "agent_first": false,
+    "moves": "3147526",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "2244",
+    "agent_first": false,
+    "moves": "2244351",
+    "opening_value": -1,
+    "last_slip": null
+   }
+  ]
+ },
+ "plain search 20000": {
+  "by_theory": {
+   "theory win": {
+    "games": 161,
+    "wins": 159,
+    "draws": 0,
+    "losses": 2
+   },
+   "theory draw": {
+    "games": 78,
+    "wins": 68,
+    "draws": 3,
+    "losses": 7
+   },
+   "theory loss": {
+    "games": 161,
+    "wins": 127,
+    "draws": 6,
+    "losses": 28
+   }
+  },
+  "lost_games": [
+   {
+    "opening": "5475",
+    "agent_first": true,
+    "moves": "54755444757741335646",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "7226",
+    "agent_first": false,
+    "moves": "722666444424667215175511631412255577733",
+    "opening_value": -1,
+    "last_slip": {
+     "stone": 12,
+     "had": 0,
+     "got": -1
+    }
+   },
+   {
+    "opening": "2746",
+    "agent_first": false,
+    "moves": "2746341",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "3635",
+    "agent_first": false,
+    "moves": "36354345212122443355114247231155666",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "4444",
+    "agent_first": false,
+    "moves": "4444565553322672474377571751221211133",
+    "opening_value": -1,
+    "last_slip": {
+     "stone": 22,
+     "had": 0,
+     "got": -1
+    }
+   },
+   {
+    "opening": "3744",
+    "agent_first": false,
+    "moves": "3744542",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "1422",
+    "agent_first": true,
+    "moves": "14221124424447333655",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "3353",
+    "agent_first": false,
+    "moves": "3353462",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "2132",
+    "agent_first": true,
+    "moves": "21322335512522511133567777771653666644",
+    "opening_value": 0,
+    "last_slip": {
+     "stone": 7,
+     "had": 0,
+     "got": -1
+    }
+   },
+   {
+    "opening": "6651",
+    "agent_first": false,
+    "moves": "6651437",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "5111",
+    "agent_first": true,
+    "moves": "511146644344313733566314661777227722",
+    "opening_value": 1,
+    "last_slip": {
+     "stone": 23,
+     "had": 1,
+     "got": -1
+    }
+   },
+   {
+    "opening": "5111",
+    "agent_first": false,
+    "moves": "51114644323221312",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "5541",
+    "agent_first": false,
+    "moves": "5541326",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "4131",
+    "agent_first": false,
+    "moves": "4131542",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "5332",
+    "agent_first": false,
+    "moves": "53324354437655466334757",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "2633",
+    "agent_first": false,
+    "moves": "2633441",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "1231",
+    "agent_first": false,
+    "moves": "12314433141443362224112",
+    "opening_value": 0,
+    "last_slip": {
+     "stone": 16,
+     "had": 1,
+     "got": -1
+    }
+   },
+   {
+    "opening": "4431",
+    "agent_first": false,
+    "moves": "4431542",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "2236",
+    "agent_first": false,
+    "moves": "2236441",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "6151",
+    "agent_first": false,
+    "moves": "6151447",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "7631",
+    "agent_first": false,
+    "moves": "763166535572252233667757235261173111444",
+    "opening_value": 0,
+    "last_slip": {
+     "stone": 16,
+     "had": 1,
+     "got": -1
+    }
+   },
+   {
+    "opening": "4241",
+    "agent_first": false,
+    "moves": "4241442112245655333",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "2365",
+    "agent_first": false,
+    "moves": "2365335353352666722677447",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "4616",
+    "agent_first": true,
+    "moves": "46163234334664434536611111222225555577",
+    "opening_value": 1,
+    "last_slip": {
+     "stone": 5,
+     "had": 1,
+     "got": -1
+    }
+   },
+   {
+    "opening": "4543",
+    "agent_first": false,
+    "moves": "45434435535224552422276333776666677",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "6251",
+    "agent_first": false,
+    "moves": "6251437",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "2221",
+    "agent_first": false,
+    "moves": "2221533353344322552111711777557766664",
+    "opening_value": 0,
+    "last_slip": {
+     "stone": 16,
+     "had": 0,
+     "got": -1
+    }
+   },
+   {
+    "opening": "2616",
+    "agent_first": true,
+    "moves": "2616434442624226646277777755535551111133",
+    "opening_value": -1,
+    "last_slip": {
+     "stone": 13,
+     "had": 0,
+     "got": -1
+    }
+   },
+   {
+    "opening": "1311",
+    "agent_first": true,
+    "moves": "13113331555557311735222222677677666644",
+    "opening_value": 0,
+    "last_slip": {
+     "stone": 15,
+     "had": 1,
+     "got": -1
+    }
+   },
+   {
+    "opening": "6144",
+    "agent_first": false,
+    "moves": "6144537",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "3643",
+    "agent_first": false,
+    "moves": "3643241",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "5745",
+    "agent_first": false,
+    "moves": "5745326",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "6455",
+    "agent_first": true,
+    "moves": "6455546655622221334444533221773366",
+    "opening_value": 0,
+    "last_slip": {
+     "stone": 5,
+     "had": 0,
+     "got": -1
+    }
+   },
+   {
+    "opening": "3147",
+    "agent_first": false,
+    "moves": "3147526",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "3135",
+    "agent_first": false,
+    "moves": "31353355522272235215161131777776446",
+    "opening_value": -1,
+    "last_slip": null
+   },
+   {
+    "opening": "6624",
+    "agent_first": true,
+    "moves": "6624444226466224275375563311111133355577",
+    "opening_value": 0,
+    "last_slip": {
+     "stone": 19,
+     "had": 0,
+     "got": -1
+    }
+   },
+   {
+    "opening": "2244",
+    "agent_first": false,
+    "moves": "2244351",
+    "opening_value": -1,
+    "last_slip": null
+   }
+  ]
+ }
+}

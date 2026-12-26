@@ -1,0 +1,42 @@
+[
+ {
+  "generation": 12,
+  "sims": 200,
+  "games": 100,
+  "wins": 20,
+  "draws": 13,
+  "losses": 67,
+  "distinct_games": 86,
+  "example": "44444666622224266233311153337777771115555"
+ },
+ {
+  "generation": 12,
+  "sims": 800,
+  "games": 100,
+  "wins": 43,
+  "draws": 11,
+  "losses": 46,
+  "distinct_games": 95,
+  "example": "44444666622224266233113173337777755555511"
+ },
+ {
+  "generation": 80,
+  "sims": 200,
+  "games": 100,
+  "wins": 100,
+  "draws": 0,
+  "losses": 0,
+  "distinct_games": 99,
+  "example": "44444666622224266213113311133355577777755"
+ },
+ {
+  "generation": 80,
+  "sims": 800,
+  "games": 100,
+  "wins": 100,
+  "draws": 0,
+  "losses": 0,
+  "distinct_games": 99,
+  "example": "44444666622224266213113311133355577777755"
+ }
+]

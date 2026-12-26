@@ -183,6 +183,6 @@ say("Loading the agent…");
 fetch("models/models.json").then(r => r.json()).then(list => {
   models = list;
   $("#models .chips").innerHTML = list.map((m, i) =>
-    `<label><input type="radio" name="model" value="${i}"${i === list.length - 1 ? " checked" : ""}><span>${m.label}<small>${m.games ? m.games.toLocaleString("en") + " games" : "no games"}</small></span></label>`).join("");
+    `<label><input type="radio" name="model" value="${i}"${i === list.length - 1 ? " checked" : ""}><span>${m.label}<small>${m.games ? m.games / 1000 + "k games" : "no games"}</small></span></label>`).join("");
   newGame();
 }).catch(() => fail("Could not load the agent. This page must be served over http, not opened as a file."));

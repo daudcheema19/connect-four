@@ -21,12 +21,11 @@ def read(name):
 
 def ends(ax, x, items, gap):
     """Direct labels at line ends, nudged apart."""
-    last = -1e9
-    for y, text, colour in sorted(items):
-        y = max(y, last + gap)
-        last = y
-        ax.annotate(text, (x, y), xytext=(9, 0), textcoords="offset points", va="center", color=INK, fontsize=9)
-        ax.annotate("●", (x, y), xytext=(2, 0), textcoords="offset points", va="center", color=colour, fontsize=6)
+    last = 1e9
+    for y, text, colour in sorted(items, reverse=True):
+        y = last = min(y, last - gap)
+        ax.annotate(text, (x, y), xytext=(9, 0), textcoords="offset points", va="center", color=INK, fontsize=9, annotation_clip=False)
+        ax.annotate("●", (x, y), xytext=(2, 0), textcoords="offset points", va="center", color=colour, fontsize=6, annotation_clip=False)
 
 
 def save(fig, name):
@@ -54,7 +53,7 @@ def perfect_moves():
         ax.annotate(f"random moves {c:.0f}%", (x[-1], c), xytext=(0, -11), textcoords="offset points",
                     ha="right", color=SOFT, fontsize=9)
         ends(ax, x[-1], items, 4.2)
-        ax.set(title=title, xlabel="self-play games (thousands)", ylim=(20, 103), xlim=(0, x[-1]))
+        ax.set(title=title, xlabel="self-play games (thousands)", ylim=(8, 103), xlim=(0, x[-1]))
     axes[0].set_ylabel("perfect moves, % of test positions")
     fig.subplots_adjust(wspace=.42)
     save(fig, "perfect_moves.png")

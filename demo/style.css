@@ -103,6 +103,10 @@ button:not(.col):disabled { opacity: .45; cursor: default; }
   h1 { font-size: 1.35rem; }
   header p { font-size: .95rem; }
   .play { grid-template-columns: minmax(0, 1fr); }
-  .controls { gap: 10px 18px; margin: 14px 0; }
-  .chips span { padding: 9px 11px; }
+  .controls { gap: 8px 14px; margin: 10px 0; }
+  #models { flex: 1 0 100%; }
+  #models .chips { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .chips { gap: 5px; }
+  .chips span { padding: 9px 8px; }
+  #models .chips span { padding: 5px 8px; }
 }

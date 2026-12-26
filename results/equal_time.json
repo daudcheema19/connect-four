@@ -1,0 +1,70 @@
+[
+ {
+  "generation": 80,
+  "sims": 25,
+  "plain_sims": 18505,
+  "net_ms_per_move": 7.11,
+  "plain_ms_per_move": 6.96,
+  "score": [
+   0.865,
+   0.82,
+   0.9075
+  ],
+  "wins": 170,
+  "draws": 6,
+  "losses": 24,
+  "moving_first": 0.905,
+  "moving_second": 0.825
+ },
+ {
+  "generation": 80,
+  "sims": 50,
+  "plain_sims": 29911,
+  "net_ms_per_move": 12.85,
+  "plain_ms_per_move": 11.72,
+  "score": [
+   0.8575,
+   0.81,
+   0.9
+  ],
+  "wins": 169,
+  "draws": 5,
+  "losses": 26,
+  "moving_first": 0.95,
+  "moving_second": 0.765
+ },
+ {
+  "generation": 80,
+  "sims": 200,
+  "plain_sims": 91161,
+  "net_ms_per_move": 37.34,
+  "plain_ms_per_move": 38.93,
+  "score": [
+   0.9075,
+   0.87,
+   0.9425
+  ],
+  "wins": 178,
+  "draws": 7,
+  "losses": 15,
+  "moving_first": 0.945,
+  "moving_second": 0.87
+ },
+ {
+  "generation": 80,
+  "sims": 800,
+  "plain_sims": 218845,
+  "net_ms_per_move": 111.41,
+  "plain_ms_per_move": 110.21,
+  "score": [
+   0.905,
+   0.865,
+   0.9425
+  ],
+  "wins": 179,
+  "draws": 4,
+  "losses": 17,
+  "moving_first": 0.98,
+  "moving_second": 0.83
+ }
+]

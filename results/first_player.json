@@ -1,0 +1,880 @@
+{
+ "head_to_head": [
+  {
+   "generation": 0,
+   "games": 0,
+   "first_wins": 208,
+   "draws": 29,
+   "second_wins": 163,
+   "distinct_games": 400,
+   "empty_board_value": -0.0772,
+   "empty_board_visits": [
+    30,
+    28,
+    28,
+    29,
+    28,
+    28,
+    29
+   ]
+  },
+  {
+   "generation": 1,
+   "games": 4000,
+   "first_wins": 231,
+   "draws": 22,
+   "second_wins": 147,
+   "distinct_games": 400,
+   "empty_board_value": -0.042,
+   "empty_board_visits": [
+    29,
+    28,
+    28,
+    29,
+    29,
+    29,
+    28
+   ]
+  },
+  {
+   "generation": 2,
+   "games": 8000,
+   "first_wins": 217,
+   "draws": 41,
+   "second_wins": 142,
+   "distinct_games": 400,
+   "empty_board_value": -0.0064,
+   "empty_board_visits": [
+    28,
+    28,
+    29,
+    30,
+    29,
+    28,
+    28
+   ]
+  },
+  {
+   "generation": 3,
+   "games": 12000,
+   "first_wins": 212,
+   "draws": 38,
+   "second_wins": 150,
+   "distinct_games": 400,
+   "empty_board_value": 0.008,
+   "empty_board_visits": [
+    28,
+    28,
+    29,
+    32,
+    29,
+    27,
+    27
+   ]
+  },
+  {
+   "generation": 5,
+   "games": 20000,
+   "first_wins": 200,
+   "draws": 37,
+   "second_wins": 163,
+   "distinct_games": 400,
+   "empty_board_value": 0.0272,
+   "empty_board_visits": [
+    24,
+    27,
+    29,
+    39,
+    29,
+    27,
+    25
+   ]
+  },
+  {
+   "generation": 8,
+   "games": 32000,
+   "first_wins": 204,
+   "draws": 32,
+   "second_wins": 164,
+   "distinct_games": 400,
+   "empty_board_value": 0.0667,
+   "empty_board_visits": [
+    20,
+    23,
+    29,
+    56,
+    29,
+    23,
+    20
+   ]
+  },
+  {
+   "generation": 12,
+   "games": 48000,
+   "first_wins": 204,
+   "draws": 30,
+   "second_wins": 166,
+   "distinct_games": 400,
+   "empty_board_value": 0.0854,
+   "empty_board_visits": [
+    14,
+    20,
+    27,
+    82,
+    24,
+    20,
+    13
+   ]
+  },
+  {
+   "generation": 18,
+   "games": 72000,
+   "first_wins": 167,
+   "draws": 46,
+   "second_wins": 187,
+   "distinct_games": 390,
+   "empty_board_value": 0.0965,
+   "empty_board_visits": [
+    6,
+    16,
+    14,
+    128,
+    14,
+    16,
+    6
+   ]
+  },
+  {
+   "generation": 25,
+   "games": 100000,
+   "first_wins": 162,
+   "draws": 65,
+   "second_wins": 173,
+   "distinct_games": 330,
+   "empty_board_value": 0.0492,
+   "empty_board_visits": [
+    4,
+    12,
+    6,
+    154,
+    6,
+    14,
+    4
+   ]
+  },
+  {
+   "generation": 35,
+   "games": 140000,
+   "first_wins": 178,
+   "draws": 138,
+   "second_wins": 84,
+   "distinct_games": 236,
+   "empty_board_value": 0.1568,
+   "empty_board_visits": [
+    1,
+    3,
+    2,
+    188,
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "generation": 50,
+   "games": 200000,
+   "first_wins": 371,
+   "draws": 18,
+   "second_wins": 11,
+   "distinct_games": 171,
+   "empty_board_value": 0.603,
+   "empty_board_visits": [
+    0,
+    1,
+    0,
+    198,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "generation": 70,
+   "games": 280000,
+   "first_wins": 392,
+   "draws": 6,
+   "second_wins": 2,
+   "distinct_games": 244,
+   "empty_board_value": 0.8802,
+   "empty_board_visits": [
+    0,
+    0,
+    0,
+    200,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "generation": 80,
+   "games": 320000,
+   "first_wins": 399,
+   "draws": 1,
+   "second_wins": 0,
+   "distinct_games": 311,
+   "empty_board_value": 0.9011,
+   "empty_board_visits": [
+    0,
+    0,
+    0,
+    200,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "self_play": [
+  {
+   "generation": 1,
+   "games": 4000,
+   "first_wins": 2144,
+   "draws": 172,
+   "second_wins": 1684,
+   "mean_length": 22.6425
+  },
+  {
+   "generation": 2,
+   "games": 4000,
+   "first_wins": 2168,
+   "draws": 224,
+   "second_wins": 1608,
+   "mean_length": 23.376
+  },
+  {
+   "generation": 3,
+   "games": 4000,
+   "first_wins": 2099,
+   "draws": 238,
+   "second_wins": 1663,
+   "mean_length": 23.11525
+  },
+  {
+   "generation": 4,
+   "games": 4000,
+   "first_wins": 2132,
+   "draws": 281,
+   "second_wins": 1587,
+   "mean_length": 23.692
+  },
+  {
+   "generation": 5,
+   "games": 4000,
+   "first_wins": 2155,
+   "draws": 265,
+   "second_wins": 1580,
+   "mean_length": 23.92775
+  },
+  {
+   "generation": 6,
+   "games": 4000,
+   "first_wins": 2099,
+   "draws": 340,
+   "second_wins": 1561,
+   "mean_length": 25.35075
+  },
+  {
+   "generation": 7,
+   "games": 4000,
+   "first_wins": 2077,
+   "draws": 308,
+   "second_wins": 1615,
+   "mean_length": 27.28325
+  },
+  {
+   "generation": 8,
+   "games": 4000,
+   "first_wins": 2048,
+   "draws": 253,
+   "second_wins": 1699,
+   "mean_length": 29.416
+  },
+  {
+   "generation": 9,
+   "games": 4000,
+   "first_wins": 2035,
+   "draws": 248,
+   "second_wins": 1717,
+   "mean_length": 30.40725
+  },
+  {
+   "generation": 10,
+   "games": 4000,
+   "first_wins": 2079,
+   "draws": 236,
+   "second_wins": 1685,
+   "mean_length": 30.34025
+  },
+  {
+   "generation": 11,
+   "games": 4000,
+   "first_wins": 2098,
+   "draws": 233,
+   "second_wins": 1669,
+   "mean_length": 31.285
+  },
+  {
+   "generation": 12,
+   "games": 4000,
+   "first_wins": 2047,
+   "draws": 261,
+   "second_wins": 1692,
+   "mean_length": 31.16875
+  },
+  {
+   "generation": 13,
+   "games": 4000,
+   "first_wins": 2054,
+   "draws": 266,
+   "second_wins": 1680,
+   "mean_length": 31.828
+  },
+  {
+   "generation": 14,
+   "games": 4000,
+   "first_wins": 2067,
+   "draws": 237,
+   "second_wins": 1696,
+   "mean_length": 31.72025
+  },
+  {
+   "generation": 15,
+   "games": 4000,
+   "first_wins": 2024,
+   "draws": 278,
+   "second_wins": 1698,
+   "mean_length": 32.027
+  },
+  {
+   "generation": 16,
+   "games": 4000,
+   "first_wins": 1946,
+   "draws": 291,
+   "second_wins": 1763,
+   "mean_length": 32.367000000000004
+  },
+  {
+   "generation": 17,
+   "games": 4000,
+   "first_wins": 1878,
+   "draws": 320,
+   "second_wins": 1802,
+   "mean_length": 32.643
+  },
+  {
+   "generation": 18,
+   "games": 4000,
+   "first_wins": 1884,
+   "draws": 281,
+   "second_wins": 1835,
+   "mean_length": 32.687
+  },
+  {
+   "generation": 19,
+   "games": 4000,
+   "first_wins": 1802,
+   "draws": 353,
+   "second_wins": 1845,
+   "mean_length": 33.1725
+  },
+  {
+   "generation": 20,
+   "games": 4000,
+   "first_wins": 1721,
+   "draws": 402,
+   "second_wins": 1877,
+   "mean_length": 33.39775
+  },
+  {
+   "generation": 21,
+   "games": 4000,
+   "first_wins": 1766,
+   "draws": 402,
+   "second_wins": 1832,
+   "mean_length": 33.1905
+  },
+  {
+   "generation": 22,
+   "games": 4000,
+   "first_wins": 1708,
+   "draws": 401,
+   "second_wins": 1891,
+   "mean_length": 33.163
+  },
+  {
+   "generation": 23,
+   "games": 4000,
+   "first_wins": 1631,
+   "draws": 411,
+   "second_wins": 1958,
+   "mean_length": 33.53975
+  },
+  {
+   "generation": 24,
+   "games": 4000,
+   "first_wins": 1663,
+   "draws": 429,
+   "second_wins": 1908,
+   "mean_length": 33.62825
+  },
+  {
+   "generation": 25,
+   "games": 4000,
+   "first_wins": 1658,
+   "draws": 461,
+   "second_wins": 1881,
+   "mean_length": 33.4155
+  },
+  {
+   "generation": 26,
+   "games": 4000,
+   "first_wins": 1669,
+   "draws": 535,
+   "second_wins": 1796,
+   "mean_length": 33.39475
+  },
+  {
+   "generation": 27,
+   "games": 4000,
+   "first_wins": 1738,
+   "draws": 523,
+   "second_wins": 1739,
+   "mean_length": 33.2965
+  },
+  {
+   "generation": 28,
+   "games": 4000,
+   "first_wins": 1710,
+   "draws": 605,
+   "second_wins": 1685,
+   "mean_length": 33.671
+  },
+  {
+   "generation": 29,
+   "games": 4000,
+   "first_wins": 1752,
+   "draws": 625,
+   "second_wins": 1623,
+   "mean_length": 33.698
+  },
+  {
+   "generation": 30,
+   "games": 4000,
+   "first_wins": 1885,
+   "draws": 566,
+   "second_wins": 1549,
+   "mean_length": 33.34175
+  },
+  {
+   "generation": 31,
+   "games": 4000,
+   "first_wins": 1919,
+   "draws": 520,
+   "second_wins": 1561,
+   "mean_length": 33.17475
+  },
+  {
+   "generation": 32,
+   "games": 4000,
+   "first_wins": 1898,
+   "draws": 538,
+   "second_wins": 1564,
+   "mean_length": 33.034
+  },
+  {
+   "generation": 33,
+   "games": 4000,
+   "first_wins": 1860,
+   "draws": 605,
+   "second_wins": 1535,
+   "mean_length": 33.0455
+  },
+  {
+   "generation": 34,
+   "games": 4000,
+   "first_wins": 1918,
+   "draws": 617,
+   "second_wins": 1465,
+   "mean_length": 33.049
+  },
+  {
+   "generation": 35,
+   "games": 4000,
+   "first_wins": 1835,
+   "draws": 697,
+   "second_wins": 1468,
+   "mean_length": 33.22325
+  },
+  {
+   "generation": 36,
+   "games": 4000,
+   "first_wins": 1803,
+   "draws": 706,
+   "second_wins": 1491,
+   "mean_length": 33.46675
+  },
+  {
+   "generation": 37,
+   "games": 4000,
+   "first_wins": 1812,
+   "draws": 697,
+   "second_wins": 1491,
+   "mean_length": 33.3875
+  },
+  {
+   "generation": 38,
+   "games": 4000,
+   "first_wins": 1968,
+   "draws": 607,
+   "second_wins": 1425,
+   "mean_length": 32.3475
+  },
+  {
+   "generation": 39,
+   "games": 4000,
+   "first_wins": 1892,
+   "draws": 793,
+   "second_wins": 1315,
+   "mean_length": 32.8585
+  },
+  {
+   "generation": 40,
+   "games": 4000,
+   "first_wins": 1870,
+   "draws": 778,
+   "second_wins": 1352,
+   "mean_length": 33.111
+  },
+  {
+   "generation": 41,
+   "games": 4000,
+   "first_wins": 2084,
+   "draws": 562,
+   "second_wins": 1354,
+   "mean_length": 33.0255
+  },
+  {
+   "generation": 42,
+   "games": 4000,
+   "first_wins": 2181,
+   "draws": 483,
+   "second_wins": 1336,
+   "mean_length": 32.79675
+  },
+  {
+   "generation": 43,
+   "games": 4000,
+   "first_wins": 2476,
+   "draws": 423,
+   "second_wins": 1101,
+   "mean_length": 32.239
+  },
+  {
+   "generation": 44,
+   "games": 4000,
+   "first_wins": 2529,
+   "draws": 403,
+   "second_wins": 1068,
+   "mean_length": 32.01075
+  },
+  {
+   "generation": 45,
+   "games": 4000,
+   "first_wins": 2587,
+   "draws": 357,
+   "second_wins": 1056,
+   "mean_length": 31.46675
+  },
+  {
+   "generation": 46,
+   "games": 4000,
+   "first_wins": 2578,
+   "draws": 398,
+   "second_wins": 1024,
+   "mean_length": 31.682
+  },
+  {
+   "generation": 47,
+   "games": 4000,
+   "first_wins": 2631,
+   "draws": 415,
+   "second_wins": 954,
+   "mean_length": 31.55875
+  },
+  {
+   "generation": 48,
+   "games": 4000,
+   "first_wins": 2697,
+   "draws": 369,
+   "second_wins": 934,
+   "mean_length": 31.33525
+  },
+  {
+   "generation": 49,
+   "games": 4000,
+   "first_wins": 2795,
+   "draws": 360,
+   "second_wins": 845,
+   "mean_length": 31.17025
+  },
+  {
+   "generation": 50,
+   "games": 4000,
+   "first_wins": 2794,
+   "draws": 343,
+   "second_wins": 863,
+   "mean_length": 30.6685
+  },
+  {
+   "generation": 51,
+   "games": 4000,
+   "first_wins": 2837,
+   "draws": 344,
+   "second_wins": 819,
+   "mean_length": 30.50125
+  },
+  {
+   "generation": 52,
+   "games": 4000,
+   "first_wins": 2846,
+   "draws": 325,
+   "second_wins": 829,
+   "mean_length": 30.4545
+  },
+  {
+   "generation": 53,
+   "games": 4000,
+   "first_wins": 2909,
+   "draws": 269,
+   "second_wins": 822,
+   "mean_length": 30.14575
+  },
+  {
+   "generation": 54,
+   "games": 4000,
+   "first_wins": 2940,
+   "draws": 301,
+   "second_wins": 759,
+   "mean_length": 30.0895
+  },
+  {
+   "generation": 55,
+   "games": 4000,
+   "first_wins": 2959,
+   "draws": 289,
+   "second_wins": 752,
+   "mean_length": 29.96325
+  },
+  {
+   "generation": 56,
+   "games": 4000,
+   "first_wins": 2859,
+   "draws": 334,
+   "second_wins": 807,
+   "mean_length": 29.99525
+  },
+  {
+   "generation": 57,
+   "games": 4000,
+   "first_wins": 2943,
+   "draws": 295,
+   "second_wins": 762,
+   "mean_length": 29.50375
+  },
+  {
+   "generation": 58,
+   "games": 4000,
+   "first_wins": 2970,
+   "draws": 286,
+   "second_wins": 744,
+   "mean_length": 29.073
+  },
+  {
+   "generation": 59,
+   "games": 4000,
+   "first_wins": 2981,
+   "draws": 265,
+   "second_wins": 754,
+   "mean_length": 29.53675
+  },
+  {
+   "generation": 60,
+   "games": 4000,
+   "first_wins": 2919,
+   "draws": 273,
+   "second_wins": 808,
+   "mean_length": 29.01025
+  },
+  {
+   "generation": 61,
+   "games": 4000,
+   "first_wins": 2964,
+   "draws": 272,
+   "second_wins": 764,
+   "mean_length": 29.142
+  },
+  {
+   "generation": 62,
+   "games": 4000,
+   "first_wins": 2956,
+   "draws": 283,
+   "second_wins": 761,
+   "mean_length": 28.7745
+  },
+  {
+   "generation": 63,
+   "games": 4000,
+   "first_wins": 2983,
+   "draws": 272,
+   "second_wins": 745,
+   "mean_length": 28.62375
+  },
+  {
+   "generation": 64,
+   "games": 4000,
+   "first_wins": 2996,
+   "draws": 284,
+   "second_wins": 720,
+   "mean_length": 28.5215
+  },
+  {
+   "generation": 65,
+   "games": 4000,
+   "first_wins": 2964,
+   "draws": 273,
+   "second_wins": 763,
+   "mean_length": 28.5405
+  },
+  {
+   "generation": 66,
+   "games": 4000,
+   "first_wins": 2979,
+   "draws": 280,
+   "second_wins": 741,
+   "mean_length": 28.35775
+  },
+  {
+   "generation": 67,
+   "games": 4000,
+   "first_wins": 2980,
+   "draws": 280,
+   "second_wins": 740,
+   "mean_length": 28.3045
+  },
+  {
+   "generation": 68,
+   "games": 4000,
+   "first_wins": 2982,
+   "draws": 268,
+   "second_wins": 750,
+   "mean_length": 27.926
+  },
+  {
+   "generation": 69,
+   "games": 4000,
+   "first_wins": 2993,
+   "draws": 266,
+   "second_wins": 741,
+   "mean_length": 27.79975
+  },
+  {
+   "generation": 70,
+   "games": 4000,
+   "first_wins": 3002,
+   "draws": 276,
+   "second_wins": 722,
+   "mean_length": 27.679
+  },
+  {
+   "generation": 71,
+   "games": 4000,
+   "first_wins": 3001,
+   "draws": 296,
+   "second_wins": 703,
+   "mean_length": 27.44025
+  },
+  {
+   "generation": 72,
+   "games": 4000,
+   "first_wins": 3006,
+   "draws": 261,
+   "second_wins": 733,
+   "mean_length": 27.138
+  },
+  {
+   "generation": 73,
+   "games": 4000,
+   "first_wins": 3037,
+   "draws": 249,
+   "second_wins": 714,
+   "mean_length": 27.15525
+  },
+  {
+   "generation": 74,
+   "games": 4000,
+   "first_wins": 3003,
+   "draws": 300,
+   "second_wins": 697,
+   "mean_length": 27.15725
+  },
+  {
+   "generation": 75,
+   "games": 4000,
+   "first_wins": 3050,
+   "draws": 272,
+   "second_wins": 678,
+   "mean_length": 26.926
+  },
+  {
+   "generation": 76,
+   "games": 4000,
+   "first_wins": 3033,
+   "draws": 278,
+   "second_wins": 689,
+   "mean_length": 26.96775
+  },
+  {
+   "generation": 77,
+   "games": 4000,
+   "first_wins": 3024,
+   "draws": 291,
+   "second_wins": 685,
+   "mean_length": 27.093
+  },
+  {
+   "generation": 78,
+   "games": 4000,
+   "first_wins": 3043,
+   "draws": 282,
+   "second_wins": 675,
+   "mean_length": 26.86725
+  },
+  {
+   "generation": 79,
+   "games": 4000,
+   "first_wins": 2974,
+   "draws": 310,
+   "second_wins": 716,
+   "mean_length": 26.954
+  },
+  {
+   "generation": 80,
+   "games": 4000,
+   "first_wins": 2999,
+   "draws": 274,
+   "second_wins": 727,
+   "mean_length": 26.60125
+  }
+ ]
+}
