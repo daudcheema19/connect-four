@@ -1,21 +1,17 @@
+@font-face { font-family: 'Bricolage Grotesque'; src: url(fonts/bricolage-grotesque.woff2) format('woff2'); font-weight: 500 700; font-display: swap; }
+@font-face { font-family: 'Public Sans'; src: url(fonts/public-sans.woff2) format('woff2'); font-weight: 400 600; font-display: swap; }
 :root {
+  color-scheme: light;
   --page: #d3c7a6; --contour: #b9aa82; --panel: #e6dec6; --ink: #1b2f2a; --soft: #465a50;
   --line: #a99b75; --board: #3a6b58; --board-edge: #2a5144; --hole: #cabd99;
   --you: #dd9a2c; --you-edge: #9a6412; --agent: #17302a; --agent-edge: #5f8a78;
   --pine: #2c5a49; --bar: #6f9080; --on-pine: #f3eedd; --focus: #8a5200;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page: #16241f; --contour: #24392f; --panel: #1e312a; --ink: #e8e0c9; --soft: #b1b89f;
-    --line: #42594c; --board: #3f7460; --board-edge: #2d5546; --hole: #1a2a24;
-    --you: #e3a33a; --you-edge: #a56f18; --agent: #ddd6bf; --agent-edge: #8f8a73;
-    --pine: #d8982f; --bar: #6a9581; --on-pine: #16241f; --focus: #f0bb5c;
-  }
-}
 * { box-sizing: border-box; }
+h1, h2 { font-family: 'Bricolage Grotesque', system-ui, sans-serif; }
 body {
   margin: 0; color: var(--ink); background: var(--page);
-  font: 16px/1.5 "Avenir Next", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  font: 16px/1.5 'Public Sans', system-ui, sans-serif;
 }
 body::before {
   content: ""; position: fixed; inset: 0; z-index: -1; background: var(--contour);
@@ -112,10 +108,12 @@ button:not(.col):disabled { opacity: .45; cursor: default; }
 }
 
 .home { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; font: 700 17px 'Bricolage Grotesque', system-ui, sans-serif; color: inherit; text-decoration: none; }
-@media (prefers-color-scheme: dark) {
-  .home img { filter: drop-shadow(1px 0 var(--ink)) drop-shadow(-1px 0 var(--ink)) drop-shadow(0 1px var(--ink)) drop-shadow(0 -1px var(--ink)); }
-}
 @media (max-width: 760px) {
   .home { margin-bottom: 4px; vertical-align: top; }
   .home img { width: auto; height: 26px; }
 }
+header { position: relative; }
+/* The site's outlined button, at the size of the buttons in its header. */
+.source { position: absolute; top: 0; right: 0; padding: 0 14px; border: 1.5px solid; border-radius: 4px; font: 600 15px/37px 'Public Sans', system-ui, sans-serif; color: inherit; text-decoration: none; }
+.source:hover { background: rgb(from currentColor r g b / .06); }
+@media (max-width: 760px) { .source { top: -2px; padding: 0 10px; font-size: 14px; line-height: 27px; } }
