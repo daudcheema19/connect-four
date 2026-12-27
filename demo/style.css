@@ -111,4 +111,11 @@ button:not(.col):disabled { opacity: .45; cursor: default; }
   #models .chips span { padding: 5px 8px; }
 }
 
-.home { display: inline-block; margin-bottom: 10px; font-weight: 700; color: inherit; text-decoration: none; }
+.home { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; font: 700 17px 'Bricolage Grotesque', system-ui, sans-serif; color: inherit; text-decoration: none; }
+@media (prefers-color-scheme: dark) {
+  .home img { filter: drop-shadow(1px 0 var(--ink)) drop-shadow(-1px 0 var(--ink)) drop-shadow(0 1px var(--ink)) drop-shadow(0 -1px var(--ink)); }
+}
+@media (max-width: 760px) {
+  .home { margin-bottom: 4px; vertical-align: top; }
+  .home img { width: auto; height: 26px; }
+}
